@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This template is retired.** Create React App is deprecated by its maintainers ([announcement](https://react.dev/blog/2025/02/14/sunsetting-create-react-app)), so [Fresh App Factory](https://fresh-app.github.io/) no longer updates this repository, and the repository is archived.
+>
+> For a fresh React app, use [fresh-vite-app-react](https://github.com/fresh-app/fresh-vite-app-react) instead (or [fresh-vite-app-react-ts](https://github.com/fresh-app/fresh-vite-app-react-ts) for TypeScript). See [fresh-app.github.io](https://fresh-app.github.io/) for all current templates.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
